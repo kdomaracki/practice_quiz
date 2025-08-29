@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Quiz</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2em; }
+        .question { margin-bottom: 1.5em; }
+        .solution { color: green; margin-top: 0.5em; }
+        .hidden { display: none; }
+        button { padding: 0.5em 1em; font-size: 1em; }
+    </style>
+</head>
+<body>
+    <h1>Quiz</h1>
+    <div id="score" style="font-size:1.5em; font-weight:bold; color:#b22222; margin-bottom:1em; display:none;"></div>
+    <form id="quiz-form">
+    <div class="question" id="question-1">
+            <div id="plot1" style="margin-bottom: 1em;"></div>
+            <label>1. What is the slope of the line shown?</label><br>
+            <input type="radio" id="q1a" name="q1" value="positive">
+            <label for="q1a">Positive</label><br>
+            <input type="radio" id="q1b" name="q1" value="negative">
+            <label for="q1b">Negative</label><br>
+            <input type="radio" id="q1c" name="q1" value="zero">
+            <label for="q1c">Zero</label><br>
+            <input type="radio" id="q1d" name="q1" value="undefined">
+            <label for="q1d">Undefined</label>
+            <div class="solution hidden" id="solution-1"></div>
+        </div>
+    <div class="question" id="question-2">
+        <div id="plot2" style="margin-bottom: 1em;"></div>
+        <label>2. What is the slope of the line shown?</label><br>
+        <input type="radio" id="q2a" name="q2" value="positive">
+        <label for="q2a">Positive</label><br>
+        <input type="radio" id="q2b" name="q2" value="negative">
+        <label for="q2b">Negative</label><br>
+        <input type="radio" id="q2c" name="q2" value="zero">
+        <label for="q2c">Zero</label><br>
+        <input type="radio" id="q2d" name="q2" value="undefined">
+        <label for="q2d">Undefined</label>
+        <div class="solution hidden" id="solution-2"></div>
+    </div>
+    <div class="question" id="question-3">
+        <label>3. What is the slope of the line passing through the points (2, 3) and (6, 11)?</label><br>
+        <input type="text" id="q3" name="q3" autocomplete="off">
+        <div class="solution hidden" id="solution-3"></div>
+    </div>
+    <div class="question" id="question-4">
+        <label>4. What is the equation of the line passing through the points (-2, 5) and (1, -4)?<br>
+        Write your answer in the form <b>y = mx + b</b>.</label><br>
+        <input type="text" id="q4" name="q4" autocomplete="off" style="width: 200px;">
+        <div class="solution hidden" id="solution-4"></div>
+    </div>
+        <button type="submit">Submit</button>
+    </form>
+    <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+    <script src="quiz.js"></script>
+</body>
+</html>
