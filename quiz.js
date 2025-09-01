@@ -1,3 +1,4 @@
+    // ...existing code...
 // quiz.js
 
 document.addEventListener('DOMContentLoaded', function() {
@@ -112,10 +113,24 @@ document.addEventListener('DOMContentLoaded', function() {
         }
         sol4.classList.remove('hidden');
 
-        // Display score
-        const scoreDiv = document.getElementById('score');
-        scoreDiv.textContent = `Score: ${score} / 4`;
-        scoreDiv.style.display = 'block';
+        // Question 5: is (8, -22) on y = -4x + 10? -4*8+10 = -32+10 = -22, so yes
+        const q5 = form.elements['q5'];
+        const sol5 = document.getElementById('solution-5');
+        const q5val = q5 && q5.value.trim().toLowerCase();
+        if (q5val === 'yes') {
+            score++;
+            sol5.textContent = 'Correct';
+            sol5.style.color = 'green';
+        } else {
+            sol5.textContent = 'Incorrect. The correct answer is yes';
+            sol5.style.color = 'red';
+        }
+        sol5.classList.remove('hidden');
+
+    // Display score
+    const scoreDiv = document.getElementById('score');
+    scoreDiv.textContent = `Score: ${score} / 5`;
+    scoreDiv.style.display = 'block';
 
         // Disable all inputs
         Array.from(form.elements).forEach(el => {
